@@ -1,0 +1,304 @@
+{
+  "users": [
+    {
+      "id": "D001",
+      "name": "Dosen Demo",
+      "username": "dosen",
+      "password": "scrypt:32768:8:1$GDgS4K4rHPuntIyE$78c5846adef2fd0fa41630755399adb3f61a3700f4d736dd9b1e7846cbb478064da71aab7c9bb1275ace1831b38045c9b15e49fa1359a36934e71253b0f5d19d",
+      "role": "dosen"
+    },
+    {
+      "id": "M001",
+      "name": "Mahasiswa Demo",
+      "username": "mahasiswa",
+      "password": "scrypt:32768:8:1$rUD5S3qd5wHOifpa$15ef1aad1d412e0ed91a940bfacc606f2e9b0a9710281df0e2cd31e6ccf43b79d80a4cb1c647086f596223a084e94adecd94825662b36a210428b05cab1768d7",
+      "role": "mahasiswa",
+      "approved": true
+    },
+    {
+      "id": "M002",
+      "name": "Budi Santoso",
+      "username": "budi",
+      "password": "scrypt:32768:8:1$yw6uvfRcHo60JIXe$0a4defba9e044b8e5aebf18dab3c1ad5ab165041b2a18e031361b6eff26dcb00db5d85e3ff5dfb31299265d96490e4e3f87403de19c4d0e6753753b7d92afb48",
+      "role": "mahasiswa",
+      "approved": true
+    },
+    {
+      "id": "M003",
+      "name": "Contoh Mahasiswa 1",
+      "username": "contoh1",
+      "password": "scrypt:32768:8:1$GLmuREpwg3NXyrpX$4e82d9f239e2bfb99bfe926dd4ec382aeabf2c2eb143df9f1073e8165503dafb001e54795bb993add75c58802f248360122e43fc2d2e44826f43b5b7cb7d186b",
+      "role": "mahasiswa",
+      "approved": true
+    },
+    {
+      "id": "M004",
+      "name": "Contoh Mahasiswa 2",
+      "username": "contoh2",
+      "password": "scrypt:32768:8:1$7x1pOrg5botzGyeD$a199fe39b43e33503005b1326efd2321fcb7a270baf2619ec8eca412ab1057284e13cdcb75a6402ba1941407d31d9ee12e5ad106acc285963c323b73550f6a5d",
+      "role": "mahasiswa",
+      "approved": true
+    },
+    {
+      "id": "A001",
+      "name": "Admin Keuangan",
+      "username": "admin",
+      "password": "scrypt:32768:8:1$ySbWLx5qZDqOZisR$4b8fdda9c4c193b27816a76d45b917992e6036c3d1bd1f1d70af494598bec7e1d7aceeccfd91eb7f8b74927c539291ff6e8c2cc3bf07fcfbbb2e36e693467eb6",
+      "role": "keuangan"
+    },
+    {
+      "id": "67255087",
+      "name": "mimiin",
+      "username": "mimin",
+      "password": "scrypt:32768:8:1$y1F60yx9nUH9lZ4y$09dfc853769f00a7d576aa62fe7b46801dd45ee6ea23c53419f91456b8d843c362c779bccef1c78a9d929236e2b09738065566554b659b96d7de603d038eb3cb",
+      "role": "mahasiswa",
+      "approved": false
+    },
+    {
+      "id": "67255005",
+      "name": "muhemmin",
+      "username": "hemin",
+      "password": "scrypt:32768:8:1$pJq7RSO7jpnYMZJO$a597ad7ad077ac9d3b513c70c2ec2d63d99e2930bac3df7c75e3d4b6a25aa757f1d563f2769e2afee39822fbecb2402790db41412baf87c3fa52d044c7f6fafa",
+      "role": "mahasiswa",
+      "approved": true
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "owner": "D001",
+      "type": "PG",
+      "text": "Apa kepanjangan dari CPU?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Program Utility",
+        "Control Processing User"
+      ],
+      "answer": "A",
+      "weight": 10
+    },
+    {
+      "id": 2,
+      "owner": "D001",
+      "type": "PG",
+      "text": "Fitur untuk mencari dan mengganti kata diseluruh file proyek adalah",
+      "options": [
+        "Membuka file dengan cepat",
+        "Search",
+        "Outline",
+        "Timeline"
+      ],
+      "answer": "B",
+      "weight": 15
+    },
+    {
+      "id": 3,
+      "owner": "D001",
+      "type": "ESAI",
+      "text": "Jelaskan pengertian sistem informasi dan sebutkan dua komponennya.",
+      "options": [],
+      "answer": "",
+      "weight": 20
+    },
+    {
+      "id": 4,
+      "owner": "D001",
+      "type": "PG",
+      "text": "Apa fungsi utama dari fitur command palette di VS CODE",
+      "options": [
+        "Mengubah tampilan warna tema",
+        "Mengakses semua perintah dan fitur dengan cepat",
+        "Mengunggah kode langsung ke github",
+        "Menghapus seluruh cache dan ekstensi yang terpasang"
+      ],
+      "answer": "B",
+      "weight": 20
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "owner": "D001",
+      "title": "Ujian Dasar Teknologi Informasi",
+      "token": "CBT2026",
+      "duration": 30,
+      "status": "Aktif",
+      "questionIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "owner": "D001",
+      "title": "Dasar VS CODE",
+      "token": "DVCDV102",
+      "duration": 15,
+      "status": "Ditutup",
+      "questionIds": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "student": "M001",
+      "studentName": "Mahasiswa Demo",
+      "examId": 1,
+      "amount": 50000,
+      "status": "LUNAS",
+      "date": "30 Nov 2026",
+      "note": "",
+      "accessToken": "CBT-KBJFV2"
+    },
+    {
+      "id": 2,
+      "student": "67255005",
+      "studentName": "muhemmin",
+      "examId": 1,
+      "amount": 50000,
+      "status": "LUNAS",
+      "date": "26 Dec 2026",
+      "note": "Simulasi",
+      "accessToken": "CBT-Z26KDB"
+    }
+  ],
+  "results": [
+    {
+      "id": 9001,
+      "student": "M003",
+      "studentName": "Contoh Mahasiswa 1",
+      "examId": 1,
+      "examTitle": "Ujian Dasar Teknologi Informasi",
+      "score": 20,
+      "maxScore": 40,
+      "status": "FINAL - DATA CONTOH",
+      "essayAnswers": [],
+      "date": "25 Des 2026 09:00",
+      "demo": true,
+      "questionReviews": [
+        {
+          "questionId": 1,
+          "question": "Apa kepanjangan dari CPU?",
+          "answer": "A",
+          "correctAnswer": "A",
+          "correct": true,
+          "note": "Jawaban benar. CPU adalah Central Processing Unit.",
+          "points": 10,
+          "maxPoints": 10
+        },
+        {
+          "questionId": 2,
+          "question": "Bahasa pemrograman yang banyak digunakan untuk analisis data adalah?",
+          "answer": "C",
+          "correctAnswer": "B",
+          "correct": false,
+          "note": "Jawaban salah. Jawaban yang benar adalah B (Python).",
+          "points": 0,
+          "maxPoints": 10
+        },
+        {
+          "questionId": 3,
+          "question": "Jelaskan pengertian sistem informasi dan sebutkan dua komponennya.",
+          "answer": "Sistem untuk mengolah data.",
+          "correctAnswer": "Penilaian dosen",
+          "correct": false,
+          "note": "Contoh jawaban esai menunggu koreksi.",
+          "points": 10,
+          "maxPoints": 20
+        }
+      ]
+    },
+    {
+      "id": 9002,
+      "student": "M004",
+      "studentName": "Contoh Mahasiswa 2",
+      "examId": 1,
+      "examTitle": "Ujian Dasar Teknologi Informasi",
+      "score": 30,
+      "maxScore": 40,
+      "status": "FINAL - DATA CONTOH",
+      "essayAnswers": [],
+      "date": "25 Des 2026 10:00",
+      "demo": true,
+      "questionReviews": [
+        {
+          "questionId": 1,
+          "question": "Apa kepanjangan dari CPU?",
+          "answer": "B",
+          "correctAnswer": "A",
+          "correct": false,
+          "note": "Jawaban salah. Jawaban yang benar adalah A (Central Processing Unit).",
+          "points": 0,
+          "maxPoints": 10
+        },
+        {
+          "questionId": 2,
+          "question": "Bahasa pemrograman yang banyak digunakan untuk analisis data adalah?",
+          "answer": "B",
+          "correctAnswer": "B",
+          "correct": true,
+          "note": "Jawaban benar. Python banyak digunakan untuk analisis data.",
+          "points": 10,
+          "maxPoints": 10
+        },
+        {
+          "questionId": 3,
+          "question": "Jelaskan pengertian sistem informasi dan sebutkan dua komponennya.",
+          "answer": "Sistem yang mengolah data menjadi informasi.",
+          "correctAnswer": "Penilaian dosen",
+          "correct": true,
+          "note": "Contoh jawaban esai dinilai baik.",
+          "points": 20,
+          "maxPoints": 20
+        }
+      ]
+    },
+    {
+      "id": 9003,
+      "student": "67255005",
+      "studentName": "muhemmin",
+      "examId": 1,
+      "examTitle": "Ujian Dasar Teknologi Informasi",
+      "score": 25,
+      "maxScore": 25,
+      "status": "FINAL",
+      "essayAnswers": [],
+      "date": "26 Dec 2026 05:03",
+      "questionReviews": [
+        {
+          "questionId": 1,
+          "question": "Apa kepanjangan dari CPU?",
+          "answer": "A",
+          "correctAnswer": "A",
+          "correct": true,
+          "note": "Jawaban benar.",
+          "points": 10,
+          "maxPoints": 10
+        },
+        {
+          "questionId": 2,
+          "question": "Fitur untuk mencari dan mengganti kata diseluruh file proyek adalah",
+          "answer": "B",
+          "correctAnswer": "B",
+          "correct": true,
+          "note": "lebih teliti lagi",
+          "points": 15,
+          "maxPoints": 15
+        }
+      ]
+    }
+  ],
+  "registrationRequests": [],
+  "demoSeeded": true,
+  "tokenAttempts": {},
+  "answerDrafts": {},
+  "doubtDrafts": {},
+  "activeExams": {},
+  "tokenLog": {}
+}
